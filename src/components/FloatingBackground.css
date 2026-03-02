@@ -1,0 +1,18 @@
+.floating-background-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none;
+    z-index: -1;
+    display: block;
+    background: #000;
+}
+
+/* Ensure global theme consistency */
+body {
+    background: #000;
+    margin: 0;
+    overflow-x: hidden;
+}
